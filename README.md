@@ -50,3 +50,21 @@ Or simply open `index.html` in a browser.
 - Kaggle: https://www.kaggle.com/shreyasshetty8055
 - RAG projects: https://codewithshreyasshetty.github.io/rag-projects/
 - SQL projects: https://codewithshreyasshetty.github.io/sql-projects/
+
+## Consolidated profile update (2026-12-18)
+
+Expanded from SHREYAS's consolidated resume variants (consistent facts only):
+broader full-stack/cloud positioning (React, TypeScript, Node, .NET Core/C#
+familiarity, Azure/AWS/OCI, PostgreSQL/MySQL/MongoDB/SQL Server, GraphQL,
+Docker/CI-CD/GitHub Actions, Agile/testing/Postman), experience proof bullets
+(Niyantha LLM incident summarisation ~25% research-time cut, PostgreSQL
+reporting +15%, ERP validation/transformation; Bermer API latency −20%;
+SG React/REST reliability), five additional project cards (AI-Powered Incident
+Management, EduPlatform LMS, Cloud Course Management, AI Healthcare Platform,
+Automated Examination Scheduling), a Cybersecurity & Product Security section
+(OWASP Top 10, secure coding, API security, authN/authZ, RBAC, input
+validation, guardrails/access control 0/12; real-time SOC threat detection
+labelled "building next" for 19 Dec), certifications (Oracle OCI AI
+Foundations Associate 2025, IBM Python for Data Science AI & Development,
+IBM Django with SQL and Databases), and achievements (GSoC 2023 SymPy,
+GeeksforGeeks College Rank 25, 400+ problems, rating 1789).
